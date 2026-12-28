@@ -1,5 +1,5 @@
-// morphyn - card preview for the hosted studio.
-// the live app is https://codemathics.design/morphyn/studio. this file is
+// morphyn - card preview for the hosted app.
+// the live app is https://codemathics.design/morphyn. this file is
 // only the index-card media: the brand mark on the same dotted canvas the
 // other experiment cards use.
 
